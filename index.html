@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Mine Game</title>
+</head>
+<body style="text-align:center; font-family:sans-serif">
+  <h2>⛏ Mine Game</h2>
+  <p id="coin">0</p>
+  <button onclick="mine()">⛏ استخراج</button>
+
+  <script>
+    let coin = 0;
+    function mine() {
+      coin++;
+      document.getElementById("coin").innerText = coin;
+    }
+  </script>
+</body>
+</html>
